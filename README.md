@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## 📋 Project Details
 
 - **Group Code:** 6MTW
