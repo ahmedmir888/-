@@ -1,8 +1,13 @@
-أعضاء المجموعة:
-هيكل خليل الفنيفن & احمد وليد خلف
-رمز المجموعة:
-6MTW
-الجهاز:
-جهاز مراقبة المريض
-رابط مشروع Wokwi:
-https://wokwi.com/projects/482420411325043713
+## 📋 Project Details
+
+- **Group Code:** 6MTW
+- **Device:** Patient Monitoring Device
+
+## 👥 Team Members
+
+- **Haikal Khalil Al-Faneefan** (هيكل خليل الفنيفن)
+- **Ahmad Walid Khalaf** (احمد وليد خلف)
+
+## 🔗 Simulation Link
+
+- **Wokwi Project:** https://wokwi.com/projects/482420411325043713
